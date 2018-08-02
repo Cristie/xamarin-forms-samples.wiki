@@ -1,1 +1,5 @@
 Welcome to the https://github.com/Cristie/xamarin-forms-samples[xamarin-forms-samples] Wiki.
+
+https://visualstudio.microsoft.com/xamarin/[Xamarin App Dev]
+
+Copyright(c) Christine Sindelar. All Rights Reserved.
