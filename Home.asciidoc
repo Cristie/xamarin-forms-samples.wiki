@@ -2,7 +2,7 @@ Welcome to the https://github.com/Cristie/xamarin-forms-samples[xamarin-forms-sa
 
 https://visualstudio.microsoft.com/xamarin/[Xamarin App Dev]
 
-https://developer.xamarin.com/samples/xamarin-forms/Weather/[Weather App for Xamarin]
+https://developer.xamarin.com/samples/xamarin-forms/Weather/[Weather App for Xamarin.Forms]
 
 http://openweathermap.org/4d09cc3b61eb52138651306a7d985564[WeatherApp API Endpoint Documentation]
 
